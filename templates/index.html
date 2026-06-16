@@ -1,0 +1,49 @@
+<html>
+
+<head>
+<title>Virtual Notice Board</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📢 Virtual Notice Board</h1>
+
+<a class="addbtn" href="/add">
+Add Notice
+</a>
+
+{% for notice in notices %}
+
+<div class="card">
+
+<h2>{{ notice[1] }}</h2>
+
+<h4>{{ notice[2] }}</h4>
+
+<p>{{ notice[3] }}</p>
+
+<a class="edit"
+href="/edit/{{ notice[0] }}">
+Edit
+</a>
+
+<a class="delete"
+href="/delete/{{ notice[0] }}">
+Delete
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

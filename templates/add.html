@@ -1,0 +1,51 @@
+<html>
+
+<head>
+
+<title>Add Notice</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Add Notice</h1>
+
+<form method="POST">
+
+<input
+type="text"
+name="title"
+placeholder="Title"
+required>
+
+<select name="category">
+
+<option>General</option>
+<option>Exam</option>
+<option>Event</option>
+<option>Placement</option>
+
+</select>
+
+<textarea
+name="message"
+placeholder="Notice Message"
+required>
+</textarea>
+
+<button>
+Post Notice
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
